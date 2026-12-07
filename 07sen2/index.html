@@ -7,13 +7,13 @@
   <title>NextWatchVidio — Watch Now</title>
   <style>
     :root {
-      --bg: #080d1b;
-      --panel: #111a2c;
-      --panel-2: #17243b;
-      --orange: #ff713d;
-      --gold: #ffd166;
-      --cyan: #54e7f2;
-      --muted: #a9b5cc;
+      --bg: #160608;
+      --panel: #2a0d12;
+      --panel-2: #3a1118;
+      --orange: #ff303d;
+      --gold: #ff7a7a;
+      --cyan: #ffb3b8;
+      --muted: #d8b8bc;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -21,8 +21,8 @@
       color: #fff;
       font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
       background:
-        radial-gradient(ellipse at 0 0, #48251d 0, transparent 34%),
-        radial-gradient(ellipse at 100% 22%, #15345b 0, transparent 36%),
+        radial-gradient(ellipse at 0 0, #65151f 0, transparent 36%),
+        radial-gradient(ellipse at 100% 22%, #4b1019 0, transparent 36%),
         var(--bg);
     }
     .page { width: min(100%, 760px); margin: auto; padding: 0 14px 34px; }
@@ -33,13 +33,13 @@
     .logo { display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 950; letter-spacing: -.7px; }
     .logo-icon {
       display: grid; place-items: center; width: 42px; height: 42px;
-      border-radius: 14px; background: linear-gradient(140deg, var(--orange), #ffb347);
-      box-shadow: 0 8px 28px #ff713d45;
+      border-radius: 14px; background: linear-gradient(140deg, #e51b2b, #ff626b);
+      box-shadow: 0 8px 28px #ff303d55;
     }
     .logo span { color: var(--gold); }
     .header-badge {
-      padding: 8px 12px; border: 1px solid #ffd16655; border-radius: 30px;
-      color: var(--gold); background: #ffd16612; font-size: 10px;
+      padding: 8px 12px; border: 1px solid #ff7a7a66; border-radius: 30px;
+      color: var(--gold); background: #ff303d18; font-size: 10px;
       font-weight: 900; letter-spacing: 1.2px;
     }
     .hero { padding: 10px 4px 22px; }
@@ -47,38 +47,38 @@
       display: inline-flex; align-items: center; gap: 8px; margin-bottom: 12px;
       color: var(--gold); font-size: 10px; font-weight: 900; letter-spacing: 2px;
     }
-    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #ff604f; box-shadow: 0 0 12px #ff604f; }
+    .live-dot { width: 8px; height: 8px; border-radius: 50%; background: #ff2638; box-shadow: 0 0 12px #ff2638; }
     h1 { font-size: clamp(30px, 7vw, 46px); line-height: 1.08; letter-spacing: -1.5px; font-weight: 950; }
     h1 span { color: var(--orange); }
     .hero p { margin-top: 12px; color: var(--muted); font-size: 13px; line-height: 1.7; }
     .ad-box {
       margin: 12px 0 18px; padding: 13px; min-height: 58px; overflow: hidden;
-      border: 1px solid #ffd16625; border-radius: 17px;
-      background: linear-gradient(140deg, #172036, #101626);
+      border: 1px solid #ff626b55; border-radius: 17px;
+      background: linear-gradient(140deg, #3a1118, #21090e);
       box-shadow: 0 10px 28px #0003;
     }
     .ad-label {
       display: flex; align-items: center; justify-content: center; gap: 9px;
-      margin-bottom: 10px; color: #91a0ba; font-size: 9px;
+      margin-bottom: 10px; color: #d9aeb3; font-size: 9px;
       font-weight: 900; letter-spacing: 2px;
     }
-    .ad-label::before, .ad-label::after { content: ""; width: 32px; height: 1px; background: #ffd16670; }
+    .ad-label::before, .ad-label::after { content: ""; width: 32px; height: 1px; background: #ff7a7a88; }
     .ad-slot { width: 100%; min-width: 0; overflow-wrap: anywhere; }
     .feature-strip {
       display: flex; align-items: center; gap: 12px; margin: 0 0 16px;
-      padding: 14px; border: 1px solid #ff9a4933; border-radius: 16px;
-      background: linear-gradient(110deg, #ff6b351b, #ffd16608, #42e8ff09);
+      padding: 14px; border: 1px solid #ff303d66; border-radius: 16px;
+      background: linear-gradient(110deg, #ff303d30, #ff7a7a12, #8d101b20);
     }
     .feature-icon {
       display: grid; place-items: center; width: 44px; height: 44px; flex: 0 0 auto;
-      border-radius: 14px; background: #ff713d22; font-size: 21px;
+      border-radius: 14px; background: #ff303d35; font-size: 21px;
     }
     .feature-title { margin-bottom: 4px; color: var(--gold); font-size: 11px; font-weight: 950; letter-spacing: 1px; }
     .feature-text { color: #c1cbe0; font-size: 11px; line-height: 1.55; }
     .video-card {
-      overflow: hidden; border: 1px solid #ffb34745; border-radius: 23px;
-      background: linear-gradient(155deg, #17233a, #0c1424 75%);
-      box-shadow: 0 20px 55px #0007, 0 0 30px #ff6b3510;
+      overflow: hidden; border: 1px solid #ff626b77; border-radius: 23px;
+      background: linear-gradient(155deg, #3a1118, #21090e 75%);
+      box-shadow: 0 20px 55px #0007, 0 0 30px #ff303d20;
     }
     .card-top {
       display: flex; align-items: center; justify-content: space-between;
@@ -87,8 +87,8 @@
     .card-title { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 900; }
     .card-title span { color: var(--gold); }
     .quality {
-      padding: 6px 9px; border: 1px solid #54e7f255; border-radius: 7px;
-      color: var(--cyan); background: #54e7f20d; font-size: 9px; font-weight: 900;
+      padding: 6px 9px; border: 1px solid #ffb3b877; border-radius: 7px;
+      color: var(--cyan); background: #ff303d18; font-size: 9px; font-weight: 900;
     }
     .video-wrap { position: relative; width: 100%; background: #02050b; }
     video {
@@ -100,25 +100,25 @@
       gap: 10px; padding: 12px 15px; color: var(--muted); font-size: 11px;
       border-top: 1px solid #ffffff12;
     }
-    .status-live { display: inline-flex; align-items: center; gap: 7px; color: #ff9b80; font-weight: 800; }
-    .status-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #ff604f; }
+    .status-live { display: inline-flex; align-items: center; gap: 7px; color: #ff9a9f; font-weight: 800; }
+    .status-live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #ff2638; }
     .engagement {
       display: flex; align-items: center; justify-content: space-between;
       gap: 10px; padding: 14px 15px; border-top: 1px solid #ffffff12;
     }
     .stats { display: flex; flex-wrap: wrap; gap: 14px; }
-    .stat { color: #b7c3d9; font-size: 11px; }
+    .stat { color: #e0c1c5; font-size: 11px; }
     .stat strong { color: var(--cyan); }
     .like-button {
-      flex: 0 0 auto; padding: 9px 13px; border: 1px solid #ff713d77;
-      border-radius: 24px; color: #ffb28d; background: #ff713d18;
+      flex: 0 0 auto; padding: 9px 13px; border: 1px solid #ff626b99;
+      border-radius: 24px; color: #ffb3b8; background: #ff303d25;
       font-size: 11px; font-weight: 900; cursor: pointer;
     }
-    .like-button.liked { color: var(--gold); background: #ff713d38; }
+    .like-button.liked { color: var(--gold); background: #ff303d50; }
     .content { padding: 20px 5px; }
     .content h2 { margin-bottom: 9px; font-size: 21px; font-weight: 950; }
     .content p { color: var(--muted); font-size: 12px; line-height: 1.8; }
-    .footer { padding: 22px 8px 5px; color: #7786a3; text-align: center; font-size: 10px; line-height: 1.9; }
+    .footer { padding: 22px 8px 5px; color: #b98c92; text-align: center; font-size: 10px; line-height: 1.9; }
     @media (max-width: 420px) {
       .logo { font-size: 18px; }
       .header-badge { font-size: 8px; padding: 7px 9px; }
@@ -168,6 +168,14 @@
       </div>
     </div>
 
+      <!-- IKLAN 3 - SCRIPT ASLI -->
+      <div class="ad-box" style="margin: 0 14px 14px;">
+        <div class="ad-label">ADVERTISEMENT</div>
+        <div class="ad-slot" id="native-ad-script-slot-3">
+          <script data-cfasync="false" async type="text/javascript" src="//vc.concurexitial.com/tKEZWlC0NUiTOjrTn/151257"></script>
+        </div>
+      </div>
+
     <article class="video-card">
       <div class="card-top">
         <div class="card-title"><span>✦</span> Now Playing</div>
@@ -184,15 +192,7 @@
 
       <div class="video-status">
         <span class="status-live">NOW PLAYING</span>
-        <span id="playStatus">Loading...span>
-      </div>
-
-      <!-- IKLAN 3 - SCRIPT ASLI -->
-      <div class="ad-box" style="margin: 0 14px 14px;">
-        <div class="ad-label">ADVERTISEMENT</div>
-        <div class="ad-slot" id="native-ad-script-slot-3">
-          <script data-cfasync="false" async type="text/javascript" src="//vc.concurexitial.com/tKEZWlC0NUiTOjrTn/151257"></script>
-        </div>
+        <span id="playStatus">Loading...</span>
       </div>
 
       <div class="engagement">
